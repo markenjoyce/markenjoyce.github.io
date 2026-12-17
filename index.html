@@ -207,6 +207,8 @@
   .p1 { background: linear-gradient(135deg, #7c5cff, #4f46e5); }
   .p2 { background: linear-gradient(135deg, #06b6d4, #3b82f6); }
   .p3 { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+  .p4 { background: linear-gradient(135deg, #10b981, #0ea5e9); }
+  .p5 { background: linear-gradient(135deg, #f59e0b, #1f2937); }
   .project-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
   .project-body h3 { font-size: 1.1rem; margin-bottom: 8px; }
   .project-body p { color: var(--muted); font-size: 0.9rem; flex: 1; }
@@ -362,7 +364,7 @@
       </div>
     </div>
     <div class="stats reveal">
-      <div class="stat"><b>5+</b><span>реализованных проектов</span></div>
+      <div class="stat"><b>6+</b><span>реализованных проектов</span></div>
       <div class="stat"><b>24 ч</b><span>среднее время ответа</span></div>
       <div class="stat"><b>100%</b><span>проектов сдано в срок</span></div>
     </div>
@@ -405,14 +407,29 @@
         </div>
       </div>
       <div class="project reveal">
-        <div class="project-preview p3">Ваш проект</div>
+        <div class="project-preview p4">Стоматология</div>
         <div class="project-body">
-          <h3>Ваш проект — следующий</h3>
-          <p>Разработаю сайт, Telegram-бота или автоматизацию под вашу задачу — от идеи до запуска. Обсудим детали и сроки.</p>
+          <h3>Стоматология «Улыбка»</h3>
+          <p>Лендинг для стоматологической клиники: услуги и цены, преимущества, запись на консультацию, адаптивная вёрстка и мягкая светлая тема.</p>
           <div class="tags">
-            <span class="tag">Свободен для заказов</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
           </div>
-          <a href="#contacts" class="project-link">Обсудить проект →</a>
+          <a href="https://dentistmsk.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">Посмотреть →</a>
+        </div>
+      </div>
+      <div class="project reveal">
+        <div class="project-preview p5">Барбершоп</div>
+        <div class="project-body">
+          <h3>Барбершоп BRUTAL</h3>
+          <p>Лендинг барбершопа в тёмной теме с золотыми акцентами: услуги, мастера, форма онлайн-записи и атмосферная подача.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="https://barbermsk.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">Посмотреть →</a>
         </div>
       </div>
     </div>
@@ -467,7 +484,6 @@
 </footer>
 
 <script>
-  // ---------- Двусторонняя анимация ----------
   const reveals = document.querySelectorAll('.reveal');
 
   window.addEventListener('scroll', updateReveals, { passive: true });
